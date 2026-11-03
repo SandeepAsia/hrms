@@ -1,0 +1,10 @@
+# Supabase CLI config — link with: supabase link --project-ref YOUR_REF
+
+[functions.review-leave]
+verify_jwt = true
+
+[functions.review-approval]
+verify_jwt = true
+
+[functions.publish-announcement]
+verify_jwt = true
